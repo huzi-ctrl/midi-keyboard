@@ -1,0 +1,29 @@
+# KiCad temporary & backup files
+*-backups/
+*.kicad_prl
+fp-info-cache
+*.bak
+*.kicad_pcb-bak
+*.kicad_sch-bak
+_autosave-*
+*.tmp
+
+# Loose Gerber and drill exports (packaged in production.zip)
+*.gbr
+*.drl
+*.gbrjob
+production/
+MIDI starter-*_Cu.pdf
+MIDI starter-*_Mask.pdf
+MIDI starter-*_Paste.pdf
+MIDI starter-*_Silkscreen.pdf
+MIDI starter-Edge_Cuts.pdf
+
+# OS & IDE files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.pio
+.pio/
