@@ -10,12 +10,12 @@ This project is a custom-designed, all-in-one USB MIDI controller and standalone
 - **Addressable RGB Lighting & Audio Output:** Sixteen reverse-mount `SK6812MINI-E` addressable RGB LEDs are daisy-chained from `TX` (`GPIO43`) to illuminate the mechanical keys and touch pads, while a passive piezo buzzer (`BZ1`) on `RX` (`GPIO44`) uses hardware PWM (`LEDC`) to generate standalone chiptune tones and audio feedback.
 
 ## Firmware
-Firmware for the **Waveshare ESP32-S3-Zero** is located in the [`firmware/`](firmware/) directory:
-- **Arduino C++ (`.ino`)**: [`firmware/arduino/midi_keyboard/midi_keyboard.ino`](firmware/arduino/midi_keyboard/midi_keyboard.ino) — Native USB MIDI (`USBMIDI`), capacitive touch auto-calibration, PCF8574AP 3x3 matrix scanning, analog slider CC filtering, rotary encoder octave control, 16-LED NeoPixel animations, and standalone LEDC piezo chiptune synth.
-- **CircuitPython (`code.py`)**: [`firmware/circuitpython/code.py`](firmware/circuitpython/code.py) — Drop-in CircuitPython alternative using `usb_midi` and `adafruit_midi`.
-- **PlatformIO**: [`firmware/platformio.ini`](firmware/platformio.ini) — Ready-to-build PlatformIO project configuration.
+Arduino firmware for the Waveshare ESP32-S3-Zero is in [`firmware/midi_keyboard/midi_keyboard.ino`](firmware/midi_keyboard/midi_keyboard.ino).
 
-See [`firmware/README.md`](firmware/README.md) for full pin mappings, MIDI CC/note tables, and flashing instructions.
+To flash from Arduino IDE:
+1. Select **ESP32S3 Dev Module** with **USB Mode: USB-OTG (TinyUSB)** for native USB MIDI.
+2. Install the **Adafruit NeoPixel** library.
+3. Upload `midi_keyboard.ino` over USB-C.
 
 ## Project Photos
 
